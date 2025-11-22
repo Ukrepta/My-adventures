@@ -1,0 +1,14 @@
+C:\Users\Rinat\source\repos\Игра Жизнь в консоли\Игра Жизнь в консоли\bin\Debug\net9.0\Игра Жизнь в консоли.exe
+C:\Users\Rinat\source\repos\Игра Жизнь в консоли\Игра Жизнь в консоли\bin\Debug\net9.0\Игра Жизнь в консоли.deps.json
+C:\Users\Rinat\source\repos\Игра Жизнь в консоли\Игра Жизнь в консоли\bin\Debug\net9.0\Игра Жизнь в консоли.runtimeconfig.json
+C:\Users\Rinat\source\repos\Игра Жизнь в консоли\Игра Жизнь в консоли\bin\Debug\net9.0\Игра Жизнь в консоли.dll
+C:\Users\Rinat\source\repos\Игра Жизнь в консоли\Игра Жизнь в консоли\bin\Debug\net9.0\Игра Жизнь в консоли.pdb
+C:\Users\Rinat\source\repos\Игра Жизнь в консоли\Игра Жизнь в консоли\obj\Debug\net9.0\Игра Жизнь в консоли.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rinat\source\repos\Игра Жизнь в консоли\Игра Жизнь в консоли\obj\Debug\net9.0\Игра Жизнь в консоли.AssemblyInfoInputs.cache
+C:\Users\Rinat\source\repos\Игра Жизнь в консоли\Игра Жизнь в консоли\obj\Debug\net9.0\Игра Жизнь в консоли.AssemblyInfo.cs
+C:\Users\Rinat\source\repos\Игра Жизнь в консоли\Игра Жизнь в консоли\obj\Debug\net9.0\Игра Жизнь в консоли.csproj.CoreCompileInputs.cache
+C:\Users\Rinat\source\repos\Игра Жизнь в консоли\Игра Жизнь в консоли\obj\Debug\net9.0\Игра Жизнь в консоли.dll
+C:\Users\Rinat\source\repos\Игра Жизнь в консоли\Игра Жизнь в консоли\obj\Debug\net9.0\refint\Игра Жизнь в консоли.dll
+C:\Users\Rinat\source\repos\Игра Жизнь в консоли\Игра Жизнь в консоли\obj\Debug\net9.0\Игра Жизнь в консоли.pdb
+C:\Users\Rinat\source\repos\Игра Жизнь в консоли\Игра Жизнь в консоли\obj\Debug\net9.0\Игра Жизнь в консоли.genruntimeconfig.cache
+C:\Users\Rinat\source\repos\Игра Жизнь в консоли\Игра Жизнь в консоли\obj\Debug\net9.0\ref\Игра Жизнь в консоли.dll

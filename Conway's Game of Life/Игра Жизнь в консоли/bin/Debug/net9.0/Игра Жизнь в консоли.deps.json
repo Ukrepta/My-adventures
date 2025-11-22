@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Игра Жизнь в консоли/1.0.0": {
+        "runtime": {
+          "Игра Жизнь в консоли.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Игра Жизнь в консоли/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
